@@ -274,8 +274,6 @@ SHAP explains exactly how each feature contributes to an individual prediction, 
 └── .gitignore
 ```
 
-> Update the filenames above if they differ in your repository.
-
 ---
 
 # 🚀 Getting Started
@@ -287,9 +285,6 @@ git clone https://github.com/sanaurrehmanarain/housing-price-prediction.git
 
 cd ames-housing-price-prediction
 ```
-
-Replace the repository URL with your actual GitHub repository.
-
 ---
 
 ## 2. Install dependencies
